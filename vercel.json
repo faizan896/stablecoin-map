@@ -19,12 +19,5 @@
         }
       ]
     }
-  ],
-  "redirects": [
-    {
-      "source": "/(.*)",
-      "destination": "https://neobank-atlas.vercel.app/?v=merchants",
-      "permanent": false
-    }
   ]
 }
