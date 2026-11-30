@@ -2,6 +2,16 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+/* this map moved into Coverage; listings saved in this browser go along in the link */
+(function(){
+  var to = "https://neobank-atlas.vercel.app/?v=merchants", saved = "";
+  try{ saved = localStorage.getItem("cm_user") || ""; }catch(e){}
+  try{ if(JSON.parse(saved || "[]").length) to += "#import=" + encodeURIComponent(saved); }catch(e){}
+  location.replace(to);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=https://neobank-atlas.vercel.app/?v=merchants"></noscript>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Merchant Directory — Stablecoin &amp; Bitcoin Acceptance Map</title>
 <meta name="description" content="Live global index of businesses accepting stablecoins and Bitcoin. 3D world map, search by location and category, register your business.">
