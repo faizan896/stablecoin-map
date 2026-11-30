@@ -1,3 +1,5 @@
+> **Moved:** this map is now the Merchants layer of Coverage, [neobank-atlas.vercel.app/?v=merchants](https://neobank-atlas.vercel.app/?v=merchants) ([source](https://github.com/faizan896/neobank-atlas)). This site redirects there and the repo is archived.
+
 # CoinMap — Stablecoin Acceptance Map
 
 A Google-Maps-style directory of businesses that accept stablecoins and Bitcoin. Search by category and city, filter by accepted coin, and let business owners submit themselves.
